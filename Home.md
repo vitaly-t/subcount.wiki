@@ -6,4 +6,5 @@ However, some of the DEV dependencies, like `chai`, require Node.js v6 as minimu
 
 ## TO-DO
 
-Add `unsubscribeAll`.
+Consider adding `live` flag to `Subscription`, for when unsubscribed manually or forced through `unsubscribeAll`.
+
